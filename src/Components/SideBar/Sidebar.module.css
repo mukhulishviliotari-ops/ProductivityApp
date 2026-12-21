@@ -1,0 +1,190 @@
+.sideBar{
+	display: flex;
+	flex: 0 0 270px;
+	flex-direction: column;
+	min-height: 100vh;
+	padding: 28px 20px 20px;
+	background: #05070b;
+	border-right: 1px solid #2d3b50;
+}
+
+.brand{
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0 4px 38px;
+	color: inherit;
+	text-decoration: none;
+}
+
+.brandMark{
+	display: grid;
+	width: 42px;
+	height: 42px;
+	flex: 0 0 42px;
+	place-items: center;
+	border-radius: 12px;
+	background: #29486f;
+	box-shadow: 0 5px 12px #0b142226;
+}
+
+.brandMark svg{
+	width: 22px;
+	height: 22px;
+	fill: #f3c878;
+}
+
+.brandMark svg path:last-child{
+	fill: #f5f8f6;
+}
+
+.brandCopy{
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+	gap: 3px;
+}
+
+.brandCopy strong{
+	color: #f0f5fc;
+	font-size: 21px;
+	font-weight: 700;
+}
+
+.brandCopy small{
+	color: #9eacc0;
+	font-size: 12px;
+}
+
+.sidebarNav{
+	display: flex;
+	flex-direction: column;
+}
+
+.navHeading{
+	margin: 0 10px 10px;
+	color: #8e9db3;
+	font-size: 11px;
+	font-weight: 700;
+	line-height: 1.4;
+}
+
+.navLink,
+.loginLink{
+	display: flex;
+	min-width: 0;
+	height: 56px;
+	align-items: center;
+	gap: 13px;
+	padding: 0 11px;
+	border: 0;
+	border-bottom: 1px solid #2c394d;
+	color: #c2ccda;
+	font-size: 16px;
+	font-weight: 500;
+	text-decoration: none;
+	transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.navLink svg,
+.loginLink svg{
+	width: 20px;
+	height: 20px;
+	flex: 0 0 20px;
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 1.7;
+}
+
+.navLink:hover,
+.loginLink:hover{
+	border-bottom-color: #7eade5;
+	background: #202f43;
+	color: #dfedff;
+}
+
+.navLink:focus-visible,
+.loginLink:focus-visible,
+.brand:focus-visible{
+	outline: 2px solid #91c2ff;
+	outline-offset: 2px;
+}
+
+.navLink[aria-current="page"]{
+	border-bottom-color: #8ebdf5;
+	background: #263d5a;
+	color: #eef5ff;
+	font-weight: 700;
+}
+
+.navLink[aria-current="page"] svg{
+	stroke-width: 2;
+}
+
+.secondaryNav{
+	margin-top: 30px;
+}
+
+.sidebarFooter{
+	margin-top: auto;
+	padding-top: 18px;
+}
+
+.loginLink{
+	height: 52px;
+	border-top: 1px solid #2c394d;
+	font-weight: 600;
+}
+
+.loginArrow{
+	margin-left: auto;
+	color: #8e9db3;
+	font-size: 18px;
+}
+
+.sidebarNote{
+	margin: 12px 11px 0;
+	color: #8e9db3;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+@media (max-width: 640px){
+	.sideBar{
+		min-height: auto;
+		flex-basis: auto;
+		padding: 18px 16px 14px;
+		border-right: 0;
+		border-bottom: 1px solid #2d3b50;
+	}
+
+	.brand{
+		margin: 0 4px 20px;
+	}
+
+	.sidebarNav{
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		column-gap: 12px;
+	}
+
+	.navHeading{
+		grid-column: 1 / -1;
+		margin-top: 8px;
+	}
+
+	.secondaryNav{
+		margin-top: 18px;
+	}
+
+	.sidebarFooter{
+		margin-top: 14px;
+		padding-top: 8px;
+	}
+
+	.sidebarNote{
+		display: none;
+	}
+}
